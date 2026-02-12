@@ -1,6 +1,6 @@
-package week04;
+package week03;
 
-import week04.geometry.Segment;
+import week03.geometry.Segment;
 
 public class Lecture {
     public static void main(String[] args) {

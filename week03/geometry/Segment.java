@@ -1,4 +1,4 @@
-package week04.geometry;
+package week03.geometry;
 
 public class Segment {
     private Point p1;

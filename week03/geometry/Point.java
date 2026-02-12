@@ -1,4 +1,4 @@
-package week04.geometry;
+package week03.geometry;
 
 public class Point {
     private float x;

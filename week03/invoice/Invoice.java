@@ -1,7 +1,5 @@
 package week03.invoice;
 
-import week04.geometry.Point;
-
 public class Invoice {
     private String partNumber;
     private String partDescription;
